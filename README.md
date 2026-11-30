@@ -3,7 +3,7 @@
 このリポジトリは **自動生成** です。`kakeibo` 本体リポジトリの main が更新されるたびに、
 GitHub Actions がソース（DDL・コード・本体文書）から再生成して上書きします。直接編集しないでください。
 
-生成元コミット: `e5f1758132064a7993b02f43fefcda22bd7049ec`（kakeibo main）
+生成元コミット: `91600daef330aded22c2e316da5e899a6d2d7d8b`（kakeibo main）
 
 ## 設計書一覧
 
